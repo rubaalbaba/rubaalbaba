@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07182e"/>
+      <stop offset="55%" stop-color="#123b68"/>
+      <stop offset="100%" stop-color="#0879bd"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5e8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+
+  <g fill="none" stroke="#38bdf8" opacity=".22" stroke-width="2">
+    <path d="M760 0 V70 H830 V115 H930"/>
+    <path d="M1200 80 H1090 V130 H1010"/>
+    <path d="M1200 250 H1080 V210 H990"/>
+    <path d="M740 320 V260 H820 V220 H900"/>
+    <circle cx="830" cy="70" r="5"/>
+    <circle cx="1090" cy="130" r="5"/>
+    <circle cx="1080" cy="210" r="5"/>
+    <circle cx="820" cy="260" r="5"/>
+  </g>
+
+  <g fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".6">
+    <path d="M900 90 L950 60 L1000 90 L1000 150 L950 180 L900 150 Z"/>
+    <path d="M920 100 L950 82 L980 100 L980 140 L950 158 L920 140 Z"/>
+  </g>
+
+  <rect x="930" y="108" width="40" height="40" rx="8"
+        fill="#0b2745" stroke="#7dd3fc" stroke-width="2"/>
+  <text x="950" y="134" font-family="Arial" font-size="19"
+        text-anchor="middle" fill="#ffffff" font-weight="bold">AI</text>
+
+  <g fill="#7dd3fc">
+    <circle cx="760" cy="70" r="4"/>
+    <circle cx="1010" cy="115" r="4"/>
+    <circle cx="990" cy="210" r="4"/>
+  </g>
+
+  <text x="75" y="112" fill="#7dd3fc"
+        font-family="Arial" font-size="18" letter-spacing="5">
+    AI &amp; DATA SCIENCE
+  </text>
+
+  <text x="72" y="177" fill="#ffffff"
+        font-family="Arial" font-size="57" font-weight="bold">
+    Ruba Albaba
+  </text>
+
+  <text x="76" y="218" fill="#c7eaff"
+        font-family="Arial" font-size="23">
+    AI &amp; Data Science Student
+  </text>
+
+  <path d="M77 250 H430" stroke="url(#glow)" stroke-width="3"/>
+
+  <text x="77" y="282" fill="#9acbea"
+        font-family="Arial" font-size="15" letter-spacing="3">
+    LEARN • EXPLORE • INNOVATE
+  </text>
+</svg>
